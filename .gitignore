@@ -1,0 +1,16 @@
+# Python 一時キャッシュファイル
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 仮想環境（venv）
+venv/
+.venv/
+env/
+
+# Streamlit 設定・キャッシュ
+.streamlit/
+
+# OS生成ファイル
+.DS_Store
+Thumbs.db
