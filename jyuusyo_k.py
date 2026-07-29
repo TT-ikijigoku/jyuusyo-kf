@@ -28,7 +28,7 @@ def geocode(address):
 st.title("住所から緯度経度を取得して地図表示＋検索リンク")
 
 # ユーザー入力欄
-address = st.text_input("住所を入力してください", "東京都新宿区西新宿2")
+address = st.text_input("住所を入力してください", "東京都新宿区西新宿7丁目")
 
 # ボタンを押したら処理開始
 if st.button("検索する"):
